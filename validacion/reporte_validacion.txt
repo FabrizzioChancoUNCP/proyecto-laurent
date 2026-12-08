@@ -1,0 +1,7 @@
+K' = -K: OK
+Ejemplo 3x3 vs Tabla 2.2: error max = 0.00e+00
+3x3: error max = 0.00e+00
+Aleatoria 64x64: error max = 9.16e-16
+01_sintetica: error max = 0.00e+00
+02_real: error max = 0.00e+00
+03_ruido_gaussiano: error max = 0.00e+00

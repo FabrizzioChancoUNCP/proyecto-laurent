@@ -1,0 +1,4 @@
+imagen,max_mag,media_mag,pct_sobre_25pct_max
+01_sintetica,1051.0,13.14,1.58
+02_real,922.1,32.82,2.29
+03_ruido_gaussiano,1004.1,121.75,4.68
