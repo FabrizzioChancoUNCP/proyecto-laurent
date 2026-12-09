@@ -1,5 +1,4 @@
 """Interfaz en vivo (Streamlit) para el filtro complejo K = Gx + iGy.
-
 Importa las funciones del Integrante 4 (src/filtro_complejo.py); NO reescribe el filtro.
 Ejecutar desde la raiz del proyecto:  streamlit run src/app.py
 """
